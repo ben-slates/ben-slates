@@ -12,7 +12,7 @@
 
 ---
 
-## ⚡ Activity & GitHub Metrics
+##  Activity & GitHub Metrics
 
 <div align="center">
 
@@ -24,18 +24,18 @@
 
 ---
 
-## 👤 Executive Profile
+##  Executive Profile
 
 Computer Science researcher specializing in **Red Teaming, Offensive Security Architecture, and Low-Level Exploit Development**.
 
 I build offensive security tools from the ground up, dissect and recreate adversarial attack vectors, and construct robust, ToS-compliant software integrations.
 
-- 🎯 **Primary Focus**: Active Directory internals, Kerberos manipulation, C2 telemetry, binary reversing, and evasive client-side mods.
-- 🔬 **Current Research**: Distributed multi-platform architectures, AV/EDR evasion mechanics, and real-time audio/network stream engineering.
+-  **Primary Focus**: Active Directory internals, Kerberos manipulation, C2 telemetry, binary reversing, and evasive client-side mods.
+-  **Current Research**: Distributed multi-platform architectures, AV/EDR evasion mechanics, and real-time audio/network stream engineering.
 
 ---
 
-## 🛡️ Core Specializations
+##  Core Specializations
 
 ```
 ┌──[ Red Team & Adversarial Operations ]
@@ -51,7 +51,7 @@ I build offensive security tools from the ground up, dissect and recreate advers
 
 ---
 
-## 🚀 Featured Engineering & Research Projects
+##  Featured Engineering & Research Projects
 
 | Project | Domain | Architecture & Highlights |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ I build offensive security tools from the ground up, dissect and recreate advers
 
 ---
 
-## 🛠️ Security Arsenal & Tooling
+##  Security Arsenal & Tooling
 
 <div align="center">
 
@@ -82,7 +82,7 @@ I build offensive security tools from the ground up, dissect and recreate advers
 
 ---
 
-## 💻 Tech & Languages Stack
+##  Tech & Languages Stack
 
 <div align="center">
 
@@ -99,7 +99,7 @@ I build offensive security tools from the ground up, dissect and recreate advers
 
 ---
 
-## 🎯 Practical Security & CTFs
+##  Practical Security & CTFs
 
 Active participant on **Hack The Box** and practical cyber training labs:
 
@@ -107,11 +107,10 @@ Active participant on **Hack The Box** and practical cyber training labs:
 
 ---
 
-## 🎓 Education
+##  Education
 
 - **B.S. in Computer Science**
-  *University of Agriculture, Faisalabad* (2023 – 2027)
-
+ 
 ---
 
 <div align="center">
