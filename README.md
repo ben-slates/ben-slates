@@ -16,13 +16,9 @@
 
 <div align="center">
 
-| 📊 Performance Metrics | 📈 Current Streak |
-| :---: | :---: |
-| <img src="https://github-readme-stats.vercel.app/api?username=ben-slates&show_icons=true&theme=radical&hide_border=true&count_private=true" width="410" alt="GitHub Stats" /> | <img src="https://github-readme-streak-stats.herokuapp.com/?user=ben-slates&theme=radical&hide_border=true" width="410" alt="Streak Stats" /> |
+ <img src="https://github-readme-streak-stats.herokuapp.com/?user=ben-slates&theme=radical&hide_border=true" width="410" alt="Streak Stats" /> 
 
 <br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ben-slates&layout=compact&theme=radical&hide_border=true" width="410" alt="Top Languages" />
 
 </div>
 
